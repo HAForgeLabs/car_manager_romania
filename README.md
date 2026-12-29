@@ -57,6 +57,29 @@ Integrarea este construită modular, astfel încât funcționalitățile să poa
 
 ---
 
+## Instalare
+
+### Instalare prin Marketplace (Home Assistant 2026.11+)
+
+[![Deschide Car Manager România în Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=HAForgeLabs&repository=car_manager_romania&category=integration)
+
+1. Deschide Home Assistant și accesează **Settings → Marketplace**.
+2. Selectează **Add from link** și introdu `https://github.com/HAForgeLabs/car_manager_romania`.
+3. Conectează GitHub dacă ți se solicită. Confirmă adăugarea (categoria Integration, dacă este necesar).
+4. Deschide pagina integrării și selectează **Install**. Urmează instrucțiunile afișate.
+5. Dacă Home Assistant solicită o repornire, repornește-l. Mergi la **Settings → Devices & Services → Add Integration** și caută **Car Manager România**.
+
+Instalările HACS existente sunt preluate automat de Marketplace când actualizezi Home Assistant la 2026.11 sau ulterior; nu trebuie reinstalate.
+
+### Instalare prin HACS (Home Assistant 2026.10 și anterior)
+
+1. Deschide HACS → Integrations și alege **Custom repositories** din meniul cu trei puncte.
+2. Adaugă `https://github.com/HAForgeLabs/car_manager_romania` cu categoria **Integration**.
+3. Instalează Car Manager România și repornește Home Assistant.
+4. Accesează **Settings → Devices & Services → Add Integration** și caută **Car Manager România**.
+
+---
+
 ## Card Lovelace dedicat
 
 Integrarea include un card Lovelace propriu, conceput special pentru afișarea rapidă a stării fiecărui vehicul.
